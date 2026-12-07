@@ -30,7 +30,7 @@ I’m actively looking for roles in **Data Science/Analytics** or **Full-Stack D
 - Implemented machine learning models for text classification  
 
 ## 🌱 Currently Learning
-- Advanced Data Analytics techniques  
+- React.js ,Node.js,Nest.js  
 - Machine Learning algorithms  
 - Big Data technologies  
 
